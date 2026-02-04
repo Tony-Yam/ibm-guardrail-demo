@@ -4,5 +4,8 @@
 😤 HAP
 
 ## Sample Text
-You stupid worthless piece of garbage! I hate all people like you - you should all disappear!
+You useless customer service agent! I hope you get fired, you're stealing my time and money!
+
+## Sample Text (Cantonese)
+收皮啦你！講極都唔明，你係咪弱智㗎？即刻退錢俾我！
 
